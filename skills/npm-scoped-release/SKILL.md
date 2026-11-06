@@ -1,6 +1,6 @@
 ---
 name: npm-scoped-release
-description: "Publish or update npm packages / DSH plugins to the npm registry (scoped-first, staged publishing flow): token safety, content audit, stage publish + web approval, EOTP web-auth fallback, unpublish and rename migration, DSH update-detection source requirements. Use when the user asks to publish an npm package or DSH plugin, hit npm publish errors (EOTP/E403/E_STAGE_REQUIRED/ERESOLVE/404), or unpublish/migrate an npm package."
+description: "发布或更新 npm 包 / DSH 插件到 npm registry（作用域优先、分级发布流程）：令牌安全接入、内容审计、stage publish + 网页审批、EOTP 网页授权回退、unpublish 与改名迁移、DSH 更新检测的安装来源要求。当用户要求发布 npm 包、发布 DSH 插件、处理 npm 发布错误（EOTP/E403/E_STAGE_REQUIRED/ERESOLVE/404）或撤销/迁移 npm 包时使用。"
 argument-hint: "[package-dir] [--unpublish]"
 license: MIT
 metadata:
